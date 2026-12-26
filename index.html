@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gita and Bible, Side by Side</title>
+<meta name="description" content="A thematic comparison of the Bhagavad Gita and the Bible, quoting verified verses from Heritage IIT Kanpur (SBG) and the World English Bible.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-mark" aria-hidden="true">GB</span>
+    <div class="brand-text">
+      <h1>Gita and Bible, Side by Side</h1>
+      <p class="tagline">Shared subjects, quoted verse by verse from two trusted online sources</p>
+    </div>
+  </div>
+  <div class="topbar-tools">
+    <div class="source-badges">
+      <a class="badge badge-gita" href="https://heritage.iitk.ac.in/SBG" target="_blank" rel="noopener">Gita: Heritage IIT Kanpur (SBG)</a>
+      <a class="badge badge-bible" href="https://worldenglish.bible/" target="_blank" rel="noopener">Bible: World English Bible</a>
+    </div>
+    <input id="search" type="search" autocomplete="off" spellcheck="false"
+           placeholder="Search subjects or verse words (e.g. mind, charity, peace)">
+  </div>
+</header>
+
+<div class="layout">
+  <nav class="nav" id="theme-nav" aria-label="Subject list"></nav>
+  <main class="main" id="main"></main>
+</div>
+
+<footer class="foot" id="foot"></footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
