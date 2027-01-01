@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gita and Bible, Side by Side</title>
-<meta name="description" content="A thematic comparison of the Bhagavad Gita and the Bible, quoting verified verses from Heritage IIT Kanpur (SBG) and the World English Bible.">
+<meta name="description" content="One Divine, many paths: a thematic comparison of the Bhagavad Gita and the Bible, quoting verified verses from Heritage IIT Kanpur (SBG) and the World English Bible. Ask natural-language questions or search exact references.">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -22,7 +22,8 @@
       <a class="badge badge-bible" href="https://worldenglish.bible/" target="_blank" rel="noopener">Bible: World English Bible</a>
     </div>
     <input id="search" type="search" autocomplete="off" spellcheck="false"
-           placeholder="Search subjects or verse words (e.g. mind, charity, peace)">
+           aria-label="Search subjects and verses"
+           placeholder="Ask a question or search a verse (e.g. How do I find peace? or John 3:16)">
   </div>
 </header>
 
@@ -34,6 +35,7 @@
 <footer class="foot" id="foot"></footer>
 
 <script src="data.js"></script>
+<script src="search.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
