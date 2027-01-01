@@ -1,38 +1,68 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Gita and Bible, Side by Side</title>
-<meta name="description" content="One Divine, many paths: a thematic comparison of the Bhagavad Gita and the Bible, quoting verified verses from Heritage IIT Kanpur (SBG) and the World English Bible. Ask natural-language questions or search exact references.">
-<link rel="stylesheet" href="styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gita and Bible, Side by Side — One God. One Family. Many Sacred Paths.</title>
+  <meta name="description" content="One God. One Family. Many Sacred Paths. Explore timeless teachings from the Bhagavad Gita and the Bible — wisdom on faith, love, forgiveness, duty, purpose and inner peace.">
+  <meta name="theme-color" content="#244B3A">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Gita and Bible, Side by Side — One God. One Family. Many Sacred Paths.">
+  <meta property="og:description" content="Explore timeless teachings from the Bhagavad Gita and the Bible. An invitation to understanding, rooted in respect for every sacred tradition.">
+  <meta property="og:url" content="https://trutam.github.io/one-divine/">
+
+  <!-- Google Fonts: Lora (headings) + Inter (body/UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<header class="topbar">
+
+<header class="topbar" role="banner">
   <div class="brand">
-    <span class="brand-mark" aria-hidden="true">GB</span>
+    <span class="brand-mark" aria-hidden="true">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <circle cx="12" cy="12" r="4" fill="#FAF7F0"/>
+        <line x1="12" y1="2" x2="12" y2="5.5" stroke="#FAF7F0" stroke-width="1.8" stroke-linecap="round"/>
+        <line x1="12" y1="18.5" x2="12" y2="22" stroke="#FAF7F0" stroke-width="1.8" stroke-linecap="round"/>
+        <line x1="2" y1="12" x2="5.5" y2="12" stroke="#FAF7F0" stroke-width="1.8" stroke-linecap="round"/>
+        <line x1="18.5" y1="12" x2="22" y2="12" stroke="#FAF7F0" stroke-width="1.8" stroke-linecap="round"/>
+        <line x1="4.93" y1="4.93" x2="7.05" y2="7.05" stroke="#FAF7F0" stroke-width="1.8" stroke-linecap="round"/>
+        <line x1="16.95" y1="16.95" x2="19.07" y2="19.07" stroke="#FAF7F0" stroke-width="1.8" stroke-linecap="round"/>
+        <line x1="4.93" y1="19.07" x2="7.05" y2="16.95" stroke="#FAF7F0" stroke-width="1.8" stroke-linecap="round"/>
+        <line x1="16.95" y1="7.05" x2="19.07" y2="4.93" stroke="#FAF7F0" stroke-width="1.8" stroke-linecap="round"/>
+      </svg>
+    </span>
     <div class="brand-text">
       <h1>Gita and Bible, Side by Side</h1>
-      <p class="tagline">Shared subjects, quoted verse by verse from two trusted online sources</p>
+      <p class="tagline">One God. One Family. Many Sacred Paths.</p>
     </div>
   </div>
   <div class="topbar-tools">
     <div class="source-badges">
-      <a class="badge badge-gita" href="https://heritage.iitk.ac.in/SBG" target="_blank" rel="noopener">Gita: Heritage IIT Kanpur (SBG)</a>
+      <a class="badge badge-gita" href="https://heritage.iitk.ac.in/SBG" target="_blank" rel="noopener">Gita: Heritage IIT Kanpur</a>
       <a class="badge badge-bible" href="https://worldenglish.bible/" target="_blank" rel="noopener">Bible: World English Bible</a>
     </div>
-    <input id="search" type="search" autocomplete="off" spellcheck="false"
-           aria-label="Search subjects and verses"
-           placeholder="Ask a question or search a verse (e.g. How do I find peace? or John 3:16)">
+    <div class="search-wrap">
+      <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/>
+        <line x1="16.5" y1="16.5" x2="22" y2="22" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+      <input id="search" type="search" autocomplete="off" spellcheck="false"
+             aria-label="Search subjects and verses"
+             placeholder="What wisdom are you seeking today?">
+    </div>
   </div>
 </header>
 
 <div class="layout">
-  <nav class="nav" id="theme-nav" aria-label="Subject list"></nav>
-  <main class="main" id="main"></main>
+  <nav class="nav" id="theme-nav" aria-label="Subject navigation"></nav>
+  <main class="main" id="main" tabindex="-1"></main>
 </div>
 
-<footer class="foot" id="foot"></footer>
+<footer class="foot" id="foot" role="contentinfo"></footer>
 
 <script src="data.js"></script>
 <script src="search.js"></script>
